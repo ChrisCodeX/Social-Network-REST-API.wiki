@@ -6,7 +6,7 @@ This repository contains a complete REST API ready for production of a Social Ne
 
 ---
 
-## **Pre-Requirements** 📋  
+# **Pre-Requirements** 📋  
 - Install Docker  
 Here is the official link to download it: https://www.docker.com/get-started/  
 - Why Docker?  
